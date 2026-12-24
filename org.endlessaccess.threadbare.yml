@@ -16,8 +16,8 @@ modules:
     buildsystem: simple
     sources:
       - type: archive
-        url: https://github.com/endlessm/threadbare/releases/download/v0.2.5/threadbare-v0.2.5-linux-metadata.tar.gz
-        sha256: 4e592a6fa723c729c48e1acae4f87e2c5e44647cfbd03b93adddfa988b3dba12
+        url: https://github.com/endlessm/threadbare/releases/download/v0.2.6/threadbare-v0.2.6-linux-metadata.tar.gz
+        sha256: d8e212944967fc89e5e9e61c6b171270f5d40c0a857e6823953d163f1ddf760b
         dest-filename: linux-metadata.tar.gz
         x-checker-data:
           type: json
@@ -27,8 +27,8 @@ modules:
             .assets[] | select(.name | endswith("-linux-metadata.tar.gz")) | .browser_download_url
 
       - type: file
-        url: https://github.com/endlessm/threadbare/releases/download/v0.2.5/threadbare-v0.2.5.pck
-        sha256: 2b437065db0543801b79a43342df7e638e3a8f199a130d1fd557774bc23cdaa4
+        url: https://github.com/endlessm/threadbare/releases/download/v0.2.6/threadbare-v0.2.6.pck
+        sha256: 3ab32f496678fadfe857769b2d0f1afdcb0514c01ad093ee91f6f27f2e59f2ca
         dest-filename: godot-runner.pck
         x-checker-data:
           type: json
